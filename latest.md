@@ -1,4 +1,4 @@
-# arxiv LLM daily — 2026-12-05
+# arxiv LLM daily — 2026-12-06
 
 the 30 most recent papers from cs.CL and cs.AI.
 
@@ -152,4 +152,4 @@ _Frederic Lemieux, Shadi Abouzeid_ • 2026-12-03
 
 Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these syst...
 
-_snapshot taken at 2026-12-05T21:29:01+00:00_
+_snapshot taken at 2026-12-06T21:28:53+00:00_
