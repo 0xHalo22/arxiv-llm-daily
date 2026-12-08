@@ -1,155 +1,155 @@
-# arxiv LLM daily — 2026-12-06
+# arxiv LLM daily — 2026-12-08
 
 the 30 most recent papers from cs.CL and cs.AI.
 
-### [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
-_Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, +11 more_ • 2026-12-03
+### [ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse](http://arxiv.org/abs/2612.09233v1)
+_Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel_ • 2026-12-05
 
-AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where ima...
+Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment,...
 
-### [Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)
-_Benjamin Heinzerling, Kentaro Inui_ • 2026-12-03
+### [Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets](http://arxiv.org/abs/2612.09226v1)
+_Elena Alvarez-Mellado_ • 2026-12-05
 
-Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment c...
+Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans resemble training spans. We profile the...
 
-### [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)
-_Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman, +3 more_ • 2026-12-03
+### [An EHR foundation model for clinical decision-making in intensive care](http://arxiv.org/abs/2612.09222v1)
+_Xiao Yang, Xuejiao Zhao, Zhiqi Shen_ • 2026-12-05
 
-Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effectiv...
+Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinic...
 
-### [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)
-_Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, +1 more_ • 2026-12-03
+### [Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models](http://arxiv.org/abs/2612.09209v1)
+_Galen J. Wilkerson_ • 2026-12-05
 
-Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and the...
+Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency r...
 
-### [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)
-_Jerry Xiong, Ying Shen, Ismini Lourentzou_ • 2026-12-03
+### [Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance](http://arxiv.org/abs/2612.09200v1)
+_Prashanth Kumar Murali_ • 2026-12-05
 
-Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of exist...
+Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliab...
 
-### [Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1)
-_Ziyao Shangguan, Ann Song, Tesca Fitzgerald_ • 2026-12-03
+### [Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning](http://arxiv.org/abs/2612.09196v1)
+_Richard Dewey, János Botyánszki, Ciamac C. Moallemi, Andrew T. Zheng_ • 2026-12-05
 
-Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evoluti...
+AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are subdued: most han...
 
-### [MINDI: The Missing Instance Dimension in Visual Foundation Models](http://arxiv.org/abs/2612.06304v1)
-_Florent Chiaroni, Ola Ahmad_ • 2026-12-03
+### [Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback](http://arxiv.org/abs/2612.09188v1)
+_Yishan Du, Mutlu Cukurova_ • 2026-12-05
 
-Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from f...
+Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that obscure where bias occurs and what it means pedagogically. We develop a span-level approach for auditing gender-cond...
 
-### [Self-Reinforcing Creativity in Diffusion Generative Models](http://arxiv.org/abs/2612.06302v1)
-_Maya Vishnevsky, Shelly Golan, Guy Ohayon, Daniel Cohen-Or, Or Patashnik_ • 2026-12-03
+### [TokenSpend: Performance--Cost Management for Multi-Model LLM Routing](http://arxiv.org/abs/2612.09187v1)
+_Nader Alfares, Selena M. Kesidis, David J. Miller, George Kesidis_ • 2026-12-05
 
-Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to...
+The proposed TokenSpend is a performance and cost aware framework for multi-model large language model (LLM) task routing. Given a set of models with varying costs and task-solving capabilities, a routing system must select the model that best balances performance and token expenditure. Existing routing systems over...
 
-### [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](http://arxiv.org/abs/2612.06297v1)
-_Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang, +6 more_ • 2026-12-03
+### [When Geometry Is Not Enough: Expressivity Limits of Fisher-Metric Gaussian Approximations](http://arxiv.org/abs/2612.09160v1)
+_Rodrigo Pereira David_ • 2026-12-05
 
-For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in i...
+Riemannian Laplace approximations can follow a posterior ridge while assigning incorrect probabilities to different parts of it. We ask whether this mismatch can be removed by freely choosing the geodesics' starting point and the tangent Gaussian's mean and covariance under a prescribed regularized Fisher metric. Fo...
 
-### [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](http://arxiv.org/abs/2612.06293v1)
-_Saman Motamed, Minghao Chen, Luc Van Gool, Iro Laina_ • 2026-12-03
+### ["The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration](http://arxiv.org/abs/2612.09151v1)
+_Seungwan Jin, Rachel Lowy, Yeonsoo Chang, Dongyeop Kang, Jeyoun Dong, +2 more_ • 2026-12-05
 
-Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everyt...
+Users' characteristics---such as cognitive profiles or social motivations---shape how they engage with robots in everyday settings, indicating the importance of considering user diversity in Human-Robot Interaction (HRI). In particular, neurodivergent (ND) users' motivations and interaction patterns can differ from...
 
-### [FireAnt: Efficient on-device agentic phone control](http://arxiv.org/abs/2612.06285v1)
-_Amir Jalalirad, Tribhuvanesh Orekondy, Aleix Torres-Camps, Alex Batlle Casellas, Aleksandr Ermolov, +11 more_ • 2026-12-03
+### [Crosscut Model for Discovery and Insight](http://arxiv.org/abs/2612.09146v1)
+_Ilya A. Shkrob_ • 2026-12-05
 
-Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: pub...
+In a knowledge graph, discovery can arise by establishing a crosscut between distant branches of knowledge, making previously unrepresented relationships accessible in a new context. We develop a graph-based framework for guiding the search for such connections. Its central quantity is a nonnegative, generally direc...
 
-### [Language to Co-Design (L2D): Towards Self Evolving Robots](http://arxiv.org/abs/2612.06259v1)
-_Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang_ • 2026-12-03
+### [When Options May Disappear: Robust Planning and Learning with Stochastic Action Sets](http://arxiv.org/abs/2612.09124v1)
+_Nadir Farhi_ • 2026-12-05
 
-Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to...
+In many control problems, some actions may be unavailable when a decision is made, because a road is closed, a communication link is down or a machine is out of order. Markov decision processes with stochastic action sets model this randomness, but they assume that the probabilities of availability are known, and th...
 
-### [PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers](http://arxiv.org/abs/2612.06258v1)
-_Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis, Sadhana Kumaravel, Danish Contractor_ • 2026-12-03
+### [Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work](http://arxiv.org/abs/2612.09122v1)
+_Kashif Imteyaz, Aditya Ponnada, Eric Umuhoza, Amedeo Pachera, Andrea Mauri, +4 more_ • 2026-12-05
 
-Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared...
+Data work depends on domain knowledge that experts often struggle to articulate: practitioners and community members recognize when a record is anomalous, an annotation is wrong, or a depiction is inappropriate, yet the basis for these judgments often remains tacit or embodied. As LLMs and agents take on more data w...
 
-### [Rethinking Text Simplification Evaluation as Preference Learning](http://arxiv.org/abs/2612.06254v1)
-_Michele Papucci, Felice Dell'Orletta, Giulia Venturi_ • 2026-12-03
+### [EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation](http://arxiv.org/abs/2612.09116v1)
+_Leyang Wang, Yi Wang, Jiahang Bai, Zixuan Huang, Peili Ma, +6 more_ • 2026-12-05
 
-Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and intro...
+Contact-rich manipulation entails the co-evolution of visual scene changes, local contact evolution, and continuous action execution within a high-dimensional Interaction Evolution Space (IES). However, existing Vision-Tactile-Language-Action (VTLA) policies rely on reactive action prediction from instantaneous obse...
 
-### [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs](http://arxiv.org/abs/2612.06243v1)
-_Mohit Singh Chauhan, Dylan Bouchard_ • 2026-12-03
+### [An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction](http://arxiv.org/abs/2612.09113v1)
+_Anca Muresan, Mihaela Cardei, Ionut Cardei_ • 2026-12-05
 
-Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model...
+Early identification of students at risk is an important yet inherently uncertain decision-making support task. Standard machine learning (ML) models often produce overconfident predictions, which can lead to misallocated resources or missed opportunities for timely intervention. This paper presents an uncertainty-a...
 
-### [Path Grammars: Separating Surface Order from Structure in Incremental Syntax](http://arxiv.org/abs/2612.06231v1)
-_Aarne Talman, Stergios Chatzikyriakidis_ • 2026-12-03
+### [Formal Libraries Amplify AI Reasoning: A First Empirical Study with CSLib](http://arxiv.org/abs/2612.09110v1)
+_Albert Jiang, Fabrizio Montesi, Xueying Qin_ • 2026-12-05
 
-Human sentence processing is incremental, but phrase-structure grammars are usually given a semantics in which the order of rule applications plays no role. In this paper we introduce Path Grammars, a family of rewriting systems in which derivations follow a stack-controlled path traversing a phrase-structure tree f...
+We investigate the extent to which formal libraries can amplify AI reasoning capabilities independently of advances in the underlying AI models. Using CSLib, the Lean Computer Science Library, we conduct 240 autonomous formalisation attempts involving three AI systems and ten results from computer science, varying t...
 
-### [GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](http://arxiv.org/abs/2612.06225v1)
-_Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani, S. Alireza Seyyed Mousavi, Hung Cao, +2 more_ • 2026-12-03
+### [Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium](http://arxiv.org/abs/2612.09105v1)
+_Yuhan Shu, Lifeng Han, Ziyi Li, Xiaohu Du, Yinqi Liu_ • 2026-12-05
 
-Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded d...
+Bronze inscriptions are a major written source for early China, and dating them from the form of their script is a specialist skill. We ask whether glyph images date a vessel beyond what its characters already say, and find that the answer depends on what is controlled. We encode 18,448 glyph images with frozen visi...
 
-### [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](http://arxiv.org/abs/2612.06223v1)
-_Andy Zeyi Liu, Haoran Sun, Yagiz Devre, Lukas Kuhn, Michael Li, +4 more_ • 2026-12-03
+### [TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](http://arxiv.org/abs/2612.09098v1)
+_Alexander D. Greenhalgh, Mansi Phute, Aeree Cho, Matthew Hull, Alec Helbling, +2 more_ • 2026-12-05
 
-The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretrain...
+Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for their residual streams. We introduce TransLatent: the first unified coordinate frame for the resi...
 
-### [On the use and limitations of large language models in historical scholarship](http://arxiv.org/abs/2612.06215v1)
-_Holle Meding, Aurel Daugs_ • 2026-12-03
+### [Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation](http://arxiv.org/abs/2612.09097v1)
+_Ruta Binkyte, Ivaxi Sheth, Tanja Bäumel, Simon Ostermann, Sahar Abdelnabi, +1 more_ • 2026-12-05
 
-The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backd...
+Linear probes are increasingly used to detect unsafe properties such as deception in large language models (LLMs). However, high predictive accuracy does not establish that a probe measures the intended property rather than a correlated alternative. We investigate this problem through a controlled reporting task in...
 
-### [What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement](http://arxiv.org/abs/2612.06206v1)
-_Rafał Wrona_ • 2026-12-03
+### [Long-Form Knowledge Graph-to-Text Generation](http://arxiv.org/abs/2612.09093v1)
+_Elena Chistova, Dmitry Devyatkin, Ilya Sochenkov_ • 2026-12-05
 
-In Gemma-3-270M we replaced one MLP input of a recipient prompt with that of its donor and measured the change in a pronoun logit margin. A public sparse transcoder predicted that change with relative RMS error 0.101. For small edits toward the same donor, its fixed-mask derivative had a readout correlation of 0.449...
+Knowledge graph (KG)-to-text generation is commonly evaluated on sentence-level benchmarks, where large language models (LLMs) obtain strong reference-based scores. However, such evaluations provide limited evidence that long-form outputs remain faithful to larger input graphs. This work introduces LAGRANGE-Doc and...
 
-### [Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs](http://arxiv.org/abs/2612.06192v1)
-_Haoning Xu, Zhaoqing Li, Shuang Liu, Huimeng Wang, Youjun Chen, +6 more_ • 2026-12-03
+### [LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces](http://arxiv.org/abs/2612.09085v1)
+_Zixuan Wang, Dayu Yue, Yilin Gui, Yufeng Zhou, Bocong Liu, +1 more_ • 2026-12-05
 
-Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction...
+Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a...
 
-### [DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark](http://arxiv.org/abs/2612.06184v1)
-_Sanae Belfrouh, Fatima Zahra Salmam, Rahhal Errattahi, Owais Mujtaba Khanday, Mohamed Baha Ben Ticha, +2 more_ • 2026-12-03
+### [Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing](http://arxiv.org/abs/2612.09082v1)
+_Mao Li_ • 2026-12-05
 
-Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark...
+Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers. We show that the surviving human/LLM signal on short open-ends is largely respondent effort. Real respondents satisfice, giving short, low-effort answers...
 
-### [A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems](http://arxiv.org/abs/2612.06175v1)
-_Yossi Daniel, Hillel Kugler_ • 2026-12-03
+### [Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents](http://arxiv.org/abs/2612.09065v1)
+_Mao Li_ • 2026-12-05
 
-Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial approximate soluti...
+Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why...
 
-### [Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests](http://arxiv.org/abs/2612.06172v1)
-_Zainb Maged Arafa Zahran, Fatma Yousuf Mohamed Abu Al Wafa, Wafaa Mohamed Elsayed Ahmed, Mostafa Mohamed Mostafa Mohamed Elsayed, Timofey Sanko, +1 more_ • 2026-12-03
+### [Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models](http://arxiv.org/abs/2612.09057v1)
+_Zhengyu Hu, Jieyu Zhang, Ziqi Gao, Ranjay Krishna, Radha Poovendran_ • 2026-12-05
 
-AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that...
+Temporal video grounding requires identifying the boundaries of events described by natural-language queries, including multiple occurrences of the same event. Existing approaches either predict structured intervals from separately extracted video and language features or leverage pretrained vision-language models (...
 
-### [Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports](http://arxiv.org/abs/2612.06170v1)
-_Shaoliang Yang, Jun Wang_ • 2026-12-03
+### [IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization](http://arxiv.org/abs/2612.09055v1)
+_Masoud Hayeri Khyavi_ • 2026-12-05
 
-A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone. A three-model council combined that verifier's vote with t...
+The Internet of Things has emerged as a transformative force, revolutionizing industries by interconnecting devices, data, and processes. In other words, the rapid advancement of the Internet of Things has redefined how industries operate, facilitating the seamless integration of devices, data, and processes. On the...
 
-### [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](http://arxiv.org/abs/2612.06167v1)
-_Anja Surina, Thomas Foster, Louis Kirsch, Edward Hughes_ • 2026-12-03
+### [Saidzoda-CA-E5-Large: Two Ways to Add Kazakh, Uzbek and Kyrgyz to a Tajik Embedder](http://arxiv.org/abs/2612.09054v1)
+_Tohir Saidzoda, Madina Abdusalomzoda, Nekruz Maxudov, Bedil Karimov, Abubakr Abdullozoda, +7 more_ • 2026-12-05
 
-Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RS...
+To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare the two on multilingual-e5-large-instruct (560M), starting from our Saidzoda-Tajik-E5-Large: arm A continues the Taji...
 
-### [NetHack+: A Configurable Environment for Long-Horizon Agent Research](http://arxiv.org/abs/2612.06161v1)
-_Jonathan Liu, Alex L. Zhang, Seth Karten_ • 2026-12-03
+### [Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs](http://arxiv.org/abs/2612.09052v1)
+_Sashikumaar Ganesan, Paranidharan M, Pinakin Choudhary, Sushmetha Sumathi Rajendran, Palakurthi Raja Karthik, +5 more_ • 2026-12-05
 
-NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an u...
+We present Dhīr, a family of compact foundation models pretrained from random initialisation by ZenteiQ for offline use on edge devices in industrial, network-denied and privacy-sensitive settings. Dhīr 2B is a dense transformer with 2.03 billion parameters, and Dhīr 5B a mixture-of-experts model with 5.09 billion p...
 
-### [MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs](http://arxiv.org/abs/2612.06157v1)
-_Zhihao Tang, Chao Li, Jun Zhao_ • 2026-12-03
+### [Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models](http://arxiv.org/abs/2612.09047v1)
+_Ben Jenkins, Mihaela Cardei_ • 2026-12-05
 
-Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still re...
+Extended chain-of-thought reasoning is often assumed to gradually refine a model's answer. We find a different pattern: reasoning models stabilize their internal representations early, then continue exploring with less influence on the final answer. In DeepSeek-R1-7B on math and science benchmarks, internal represen...
 
-### [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](http://arxiv.org/abs/2612.06141v1)
-_Nathan Elger, Jun Zhou, Ben Torkian, Adam Frederiksen, Myk Milligan, +7 more_ • 2026-12-03
+### [Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents](http://arxiv.org/abs/2612.09034v1)
+_Aadvait Hirde, Sagar Samtani_ • 2026-12-05
 
-Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize...
+The growing number of AI agents available for travel, finance, and other high-impact tasks has become a significant coordination concern. Users often copy and forward the results of these agents across separate applications to complete a task that crosses organizations. Proactively connecting agents in one client ca...
 
-### [Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents](http://arxiv.org/abs/2612.06139v1)
-_Frederic Lemieux, Shadi Abouzeid_ • 2026-12-03
+### [Building Trust in Large Language Model-Generated Congestion Control at Scale with Fidelity-Preserving Evaluation](http://arxiv.org/abs/2612.09032v1)
+_Mingrui Zhang, Hamid Bagheri, Lisong Xu_ • 2026-12-05
 
-Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these syst...
+Large language models (LLMs) can rapidly generate executable algorithms, while building trust in these executable algorithms requires behavioral evidence of how they perform across operating environments. We study this problem for LLM-generated congestion control algorithms (CCAs). Exhaustively collecting such evide...
 
-_snapshot taken at 2026-12-06T21:28:53+00:00_
+_snapshot taken at 2026-12-08T03:09:28+00:00_
