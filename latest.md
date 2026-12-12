@@ -1,4 +1,4 @@
-# arxiv LLM daily — 2026-12-11
+# arxiv LLM daily — 2026-12-12
 
 the 30 most recent papers from cs.CL and cs.AI.
 
@@ -152,4 +152,4 @@ _Miyeon Kim, Yoonseo Chung, Richeng Xuan, Soo Kyung Kim, Hyunsoo Cho_ • 2026-1
 
 Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics capture complementary...
 
-_snapshot taken at 2026-12-11T06:47:02+00:00_
+_snapshot taken at 2026-12-12T06:44:29+00:00_
