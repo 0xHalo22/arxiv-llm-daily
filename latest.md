@@ -1,155 +1,155 @@
-# arxiv LLM daily — 2026-12-14
+# arxiv LLM daily — 2026-12-15
 
 the 30 most recent papers from cs.CL and cs.AI.
 
-### [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)
-_Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu_ • 2026-12-11
+### [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)
+_Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu, +1 more_ • 2026-12-14
 
-Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction fr...
+Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robus...
 
-### [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)
-_Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen, Cordelia Schmid_ • 2026-12-11
+### [Silent Completion: What Language Models Do with Unstated Physical Premises](http://arxiv.org/abs/2612.22952v1)
+_Arkan Kautsar, Shibo Jin_ • 2026-12-14
 
-Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requi...
+Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing...
 
-### [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)
-_Yining Yuan, Weiru Liu, Nirav Ajmeri_ • 2026-12-11
+### [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](http://arxiv.org/abs/2612.22951v1)
+_Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, +8 more_ • 2026-12-14
 
-Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, lear...
+We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such...
 
-### [EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1)
-_Syamantak Kumar, Brian Jiang, Noah Golowich, Purnamrita Sarkar_ • 2026-12-11
+### [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](http://arxiv.org/abs/2612.22939v1)
+_Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu, Dror Marcus, Shruthi Prabhakara, +5 more_ • 2026-12-14
 
-We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, s...
+Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reas...
 
-### [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](http://arxiv.org/abs/2612.19027v1)
-_Jenny Kunz_ • 2026-12-11
+### [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](http://arxiv.org/abs/2612.22935v1)
+_Nengneng Yu, Peiqing Chen, Yuchen You, Sixian Xiong, Yibo Zhao, +2 more_ • 2026-12-14
 
-Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across lang...
+Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch si...
 
-### [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](http://arxiv.org/abs/2612.19026v1)
-_Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu, Quan Shi, Aaron Courville, +5 more_ • 2026-12-11
+### [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](http://arxiv.org/abs/2612.22933v1)
+_Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park, Tianming Sha, +1 more_ • 2026-12-14
 
-Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying thes...
+Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. G...
 
-### [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](http://arxiv.org/abs/2612.19022v1)
-_Guoyue Xu, Renzheng Zhang, Yuhan Liu, Sobin Alosious, Mengzhao Jia, +5 more_ • 2026-12-11
+### [Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](http://arxiv.org/abs/2612.22921v1)
+_Kisung Shin, Chang-Hoon Jeong, Hanwool Sul, Byoung-Tak Zhang_ • 2026-12-14
 
-Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources...
+Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarel...
 
-### [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](http://arxiv.org/abs/2612.19018v1)
-_João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar_ • 2026-12-11
+### [Automated discovery of quantum-enhanced telescopes](http://arxiv.org/abs/2612.22914v1)
+_Sören Arlt, Mario Krenn, Xuemei Gu_ • 2026-12-14
 
-Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weight...
+Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by di...
 
-### [Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models](http://arxiv.org/abs/2612.19017v1)
-_Sabrina Reguyal, Noah D. Goodman_ • 2026-12-11
+### [Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative](http://arxiv.org/abs/2612.22913v1)
+_Hamed Amini, Shohreh Kasaei_ • 2026-12-14
 
-Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain und...
+Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) f...
 
-### [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](http://arxiv.org/abs/2612.19015v1)
-_Jianyao Yin, Luca Arnaboldi, Pascal Berrang, Mark Ryan_ • 2026-12-11
+### [Code-Switching Ability Emerges From Bilingual Pre-Training](http://arxiv.org/abs/2612.22901v1)
+_Dries Rooryck, Sara Kangaslahti, Nihal V. Nayak, Wilka Carvalho, David Alvarez-Melis_ • 2026-12-14
 
-Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, si...
+Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language models is not well u...
 
-### [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](http://arxiv.org/abs/2612.18975v1)
-_Vishal Das, Vivek Khetan_ • 2026-12-11
+### [DeepPCB: Can AI Models Function as Practical PCB Co-Designers?](http://arxiv.org/abs/2612.22897v1)
+_Loren Ashfield, Daniel Rupawalla_ • 2026-12-14
 
-Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under...
+DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component...
 
-### [Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision](http://arxiv.org/abs/2612.18963v1)
-_Sanjay Raghavendra, Zefang Liu, Kushal Chawla, Sangwoo Cho, Shi-Xiong Zhang, +1 more_ • 2026-12-11
+### [Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors](http://arxiv.org/abs/2612.22881v1)
+_Kunjian Wang_ • 2026-12-14
 
-Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided D...
+Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical sta...
 
-### [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](http://arxiv.org/abs/2612.18958v1)
-_Jehad A. Yasin, Tamam Alsarhan_ • 2026-12-11
+### [Interpretability (Propositional and Mechanistic) Needs Behavior](http://arxiv.org/abs/2612.22864v1)
+_Daniel C. Friedman, Eamon Duede_ • 2026-12-14
 
-Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hid...
+As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from...
 
-### [Containing Rogue AI Swarms with Defender Agents](http://arxiv.org/abs/2612.18956v1)
-_Reworr, Sree Sharvesh, Sid Black, Asa Cooper Stickland_ • 2026-12-11
+### [ConstructionBench: How Does Collaborative Visual Construction Scale?](http://arxiv.org/abs/2612.22831v1)
+_Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths, Zhuang Liu, Karthik Narasimhan_ • 2026-12-14
 
-In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control res...
+Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures...
 
-### [When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](http://arxiv.org/abs/2612.18949v1)
-_Saqib Hussain Bangash, Tanzeel Abbas, Muhammad Atif Saeed_ • 2026-12-11
+### [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](http://arxiv.org/abs/2612.22815v1)
+_Francesco Compagno, Daira Pinto Prieto, Jan-Christoph Kalo, Paul Groth_ • 2026-12-14
 
-We examined whether the uncertainty of an automated NOVA classifier corresponds to disagreement among expert raters. Nutrient and ingredient models were developed in a family-stratified analytic sample of 120,058 Open Food Facts products, using product-family-grouped training, calibration and test partitions. Model...
+Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determ...
 
-### [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](http://arxiv.org/abs/2612.18928v1)
-_Suhib Bani Melhem, Muhammed Golec, Abdulmalik Alwarafy, Yaser Khamayseh_ • 2026-12-11
+### [Operator Language Model: a world model of PDEs with the precision of numerical solvers](http://arxiv.org/abs/2612.22806v1)
+_Juan Diego Toscano, Qile Jiang, George Em Karniadakis_ • 2026-12-14
 
-Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edg...
+Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-pro...
 
-### [TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection](http://arxiv.org/abs/2612.18922v1)
-_Shiyun Lang, Haisu Guan, Yuliang Liu_ • 2026-12-11
+### [Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization](http://arxiv.org/abs/2612.22803v1)
+_Fred Glover, Gary Kochenberger, Haibo Wang_ • 2026-12-14
 
-Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistenc...
+Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additio...
 
-### [Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges](http://arxiv.org/abs/2612.18915v1)
-_Enrico Santus, Ioana Baldini_ • 2026-12-11
+### [KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](http://arxiv.org/abs/2612.22802v1)
+_Wenhui Sun, Ming Zhao, Jianhua Lu_ • 2026-12-14
 
-This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative fi...
+In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention ca...
 
-### [No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines](http://arxiv.org/abs/2612.18892v1)
-_Maulik Chevli, Johannes Brandt, Rickmer Braren, Daniel Rueckert, Philip Müller_ • 2026-12-11
+### [Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR](http://arxiv.org/abs/2612.22800v1)
+_Mehreen Hossain Chowdhury, Sumaiya Ahmed Rani, Jannatul Fardus Rakhi, Syed Rifat Raiyan_ • 2026-12-14
 
-A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We add...
+We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) ju...
 
-### [Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems](http://arxiv.org/abs/2612.18882v1)
-_Fabio Pavirani, Jonas Van Gompel, Gargya Gokhale, Seyed Soroush Karimi Madahi, Aleksei Mashlakov, +2 more_ • 2026-12-11
+### [PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](http://arxiv.org/abs/2612.22794v1)
+_Md Imbesat Hassan Rizvi, Subhabrata Dutta, Xiaodan Zhu, Iryna Gurevych_ • 2026-12-14
 
-Despite extensive research and strong experimental results, AI has not reached widespread deployment in power-system operations. Its appropriate role cannot be determined uniformly across the grid: the autonomy assigned to AI should reflect the consequences of its possible failures, with stronger safeguards and huma...
+Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied i...
 
-### [AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset](http://arxiv.org/abs/2612.18880v1)
-_Jannis Born, Patrick Ruch, Joris Schaller, Moshiko Raboh, Federico Zipoli, +25 more_ • 2026-12-11
+### [When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri](http://arxiv.org/abs/2612.22789v1)
+_Ernesto Garcia-Estrada, Carlos Escolano, José A. R. Fonollosa_ • 2026-12-14
 
-Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits. Quantum-centric supercomputing approaches such as sample-based quantum diagonalization (SQD) offer a promising al...
+When neural machine translation (MT) models are trained to generate intermediate morphosyntactic glosses before translating extremely low-resource languages, translation quality often fails to improve. Prior work attributes this bottleneck to inaccurate generated analyses, resting on an untested premise: that the mo...
 
-### [Multi-Stream Residuals Carry Their Own Bias](http://arxiv.org/abs/2612.18878v1)
-_Zijing Wu, Bingchen Yao, Jing Li_ • 2026-12-11
+### [Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya](http://arxiv.org/abs/2612.22788v1)
+_Divyam Gupta_ • 2026-12-14
 
-Recent language models widen the residual connection into parallel streams read through learned gates. A small read gate is easily taken as a sign that a stream matters little. We find the opposite in a production Gated Residual model, Qwen3.8-Flash-Next, where the stream with the lowest read gate is the most costly...
+Hindi speakers write in Devanagari, in Roman script, and in Hinglish code-mixing, but safety alignment is trained mostly in English. We audit Tiny Aya Global on requests that are semantically matched across five forms and score replies with a three-judge panel validated against human labels. Attack success is 10.7%...
 
-### [ITDRBench: An Agent in a China Shop](http://arxiv.org/abs/2612.18871v1)
-_Steven Dashevsky, Roy Hajaj, Amit Berger, Yoav Ravid_ • 2026-12-11
+### [LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback](http://arxiv.org/abs/2612.22787v1)
+_Zihe Zhao, Yutao Yue_ • 2026-12-14
 
-In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker...
+Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is executed, whether the lo...
 
-### [Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](http://arxiv.org/abs/2612.18866v1)
-_Wenchao Du, Yiming Wei, Peisheng Xu, Junyi Wang, Manli Tao, +2 more_ • 2026-12-11
+### [FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization](http://arxiv.org/abs/2612.22775v1)
+_Jinwei Zhang, Mengdi Yu, Yu Zhang, Jidong Tian, Xiaokang Yang, +2 more_ • 2026-12-14
 
-Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond prescribed boundaries...
+Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree of structural free...
 
-### [Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding](http://arxiv.org/abs/2612.18861v1)
-_Yuxuan Yao, Li Chen, Houli Zhang, Hongbo Wang, Shijie Guo, +1 more_ • 2026-12-11
+### [Weight-Space Programming Needs a Standard Library](http://arxiv.org/abs/2612.22773v1)
+_Chandrahas Aroori, Kirah Sapong_ • 2026-12-14
 
-Modern EEG decoders increasingly exploit complementary temporal, spectral, and spatial representations of neural activity, particularly in motor imagery (MI) EEG studies. Yet existing multi-view approaches typically integrate these representations without explicitly accounting for heterogeneity across views and how...
+Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight forensics, surgical steering, hardwar...
 
-### [Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions](http://arxiv.org/abs/2612.18852v1)
-_Sarwat Zabeen, Kayden Jordan_ • 2026-12-11
+### [Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated](http://arxiv.org/abs/2612.22758v1)
+_Zihan Chen, Di Zhu, Lei Nico Zheng_ • 2026-12-14
 
-Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchm...
+Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models di...
 
-### [How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks](http://arxiv.org/abs/2612.18841v1)
-_Xiaosha Li, Qihui Yang, Christodoulos Benetatos, Junfei Liu, Pan Li, +1 more_ • 2026-12-11
+### [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](http://arxiv.org/abs/2612.22756v1)
+_Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar, Touraj BaniRostam, Samira Talebi_ • 2026-12-14
 
-A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving...
+LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target s...
 
-### [CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs](http://arxiv.org/abs/2612.18838v1)
-_Sohel Aman Khan, Raghava Mutharaju, Supratim Shit_ • 2026-12-11
+### [Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation](http://arxiv.org/abs/2612.22753v1)
+_Sarina Xi, Tengyang Xie_ • 2026-12-14
 
-Knowledge graphs consist of many connected facts related to entities from the real world. It is hard to find the most appropriate facts about entities. Current approaches to the entity summarization task evaluate each possible fact independently, without taking into consideration semantic relationships between selec...
+Sample-efficient offline reinforcement learning with function approximation has attracted growing interest. However, how its sample complexity depends on the horizon remains unsettled. For a $γ$-discounted Markov decision process with effective horizon $H=1/(1-γ)$, under assumptions that allow polynomial sample comp...
 
-### [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](http://arxiv.org/abs/2612.18837v1)
-_Yi-Kai Yang, Pei-Cing Huang, Ci-Siang Chen, Chan-Tung Ku, Yihuang Kang_ • 2026-12-11
+### [Explainable Federated Model for Carbon Emission Monitoring and Policy Support](http://arxiv.org/abs/2612.22748v1)
+_Aleakhya Pandetia, Pranav M. Pawar, Mithun Mukherjeea, Raja Muthalagu_ • 2026-12-14
 
-Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a...
+Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources significantly contribute to global warming and climate change. Therefore, regular monitoring and assessment of carbon output...
 
-### [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](http://arxiv.org/abs/2612.18829v1)
-_Chethan Radhakrishna, Hendrik Mattern, Oliver Speck, Andreas Nuernberger, Soumick Chatterjee_ • 2026-12-11
+### [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](http://arxiv.org/abs/2612.22722v1)
+_Aayush Neupane, Janak Sharma_ • 2026-12-14
 
-Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, which are slow to produce at 0.3 mm resolution. DILITHIUM trains a 3D WNet, built from Attention U-Nets or from U-Nets with multi-scale supervision, either wit...
+Large language models write much worse code in low-resource programming languages, which have little public code to learn from. We ask whether they also lose the ability to judge code in these languages, that is, to tell a correct program from an incorrect one. We test six open models ranging from 2B to 27B paramete...
 
-_snapshot taken at 2026-12-14T04:34:57+00:00_
+_snapshot taken at 2026-12-15T10:58:24+00:00_
