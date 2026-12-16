@@ -152,4 +152,4 @@ _Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li, +3 more_ • 202
 
 Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures under device mismatch. We introduce AMS-LayoutBench, a benchmark for language model agents on 18 fixed analog and mixed-signal netlists in SKY130. We score design rule compliance at ind...
 
-_snapshot taken at 2026-12-16T06:46:41+00:00_
+_snapshot taken at 2026-12-16T21:55:04+00:00_
