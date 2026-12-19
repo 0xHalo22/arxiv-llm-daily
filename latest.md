@@ -1,4 +1,4 @@
-# arxiv LLM daily — 2026-12-18
+# arxiv LLM daily — 2026-12-19
 
 the 30 most recent papers from cs.CL and cs.AI.
 
@@ -152,4 +152,4 @@ _Mohsinul Kabir, Faria Binte Kader, Nafisa Hossain Nujat, Tasmia Binte Sogir, Fa
 
 Progress in mental health research remains constrained by the accessibility of adequate, high-quality data. Annotating mental health data requires a lot of resources and expert monitoring. In this study, we explore the utility of active learning with Human-in-the-Loop labeling approach to reduce the annotation task...
 
-_snapshot taken at 2026-12-18T18:21:56+00:00_
+_snapshot taken at 2026-12-19T17:53:36+00:00_
