@@ -1,4 +1,4 @@
-# arxiv LLM daily — 2026-12-25
+# arxiv LLM daily — 2026-12-26
 
 the 30 most recent papers from cs.CL and cs.AI.
 
@@ -152,4 +152,4 @@ _Suyang Xi, Songtao Hu, Shansong Wang, Mojtaba Safari, Mingzhe Hu, +5 more_ • 
 
 Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or p...
 
-_snapshot taken at 2026-12-25T19:27:07+00:00_
+_snapshot taken at 2026-12-26T18:20:55+00:00_
