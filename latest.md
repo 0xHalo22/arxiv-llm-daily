@@ -1,155 +1,155 @@
-# arxiv LLM daily — 2026-12-31
+# arxiv LLM daily — 2027-01-01
 
 the 30 most recent papers from cs.CL and cs.AI.
 
-### [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
-_Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, +9 more_ • 2026-12-30
+### [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
+_Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda, +3 more_ • 2026-12-31
 
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body...
+Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled...
 
-### [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
-_Chao Zhang, Abe Davis_ • 2026-12-30
+### [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1)
+_Oliver Zahn_ • 2026-12-31
 
-AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term...
+Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader w...
 
-### [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)
-_Akshay Balsubramani_ • 2026-12-30
+### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1)
+_Ciem Cornelissen, Sam Leroux, Pieter Simoens_ • 2026-12-31
 
-Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is add...
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a di...
 
-### [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1)
-_Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga_ • 2026-12-30
+### [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51117v1)
+_Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao_ • 2026-12-31
 
-Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions,...
+State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal...
 
-### [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](http://arxiv.org/abs/2612.49124v1)
-_M. Amin Rahimian, Marios Papachristou, Yuxin Liu_ • 2026-12-30
+### [Modeling Longitudinal Patient States with an EHR World Model](http://arxiv.org/abs/2612.51114v1)
+_Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong Sun, Yanfeng Wang, +4 more_ • 2026-12-31
 
-We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual obse...
+Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling....
 
-### [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](http://arxiv.org/abs/2612.49111v1)
-_Tongyao Zhu, Wai Hong Teh, Timothy Baldwin, Min-Yen Kan_ • 2026-12-30
+### [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](http://arxiv.org/abs/2612.51113v1)
+_Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin, +2 more_ • 2026-12-31
 
-Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever l...
+Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation....
 
-### [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.49102v1)
-_Weibo Li, Xiyang Hu_ • 2026-12-30
+### [Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory](http://arxiv.org/abs/2612.51103v1)
+_Oliver Zahn_ • 2026-12-31
 
-Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents o...
+A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior know...
 
-### [Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](http://arxiv.org/abs/2612.49090v1)
-_Zhen Yang_ • 2026-12-30
+### [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](http://arxiv.org/abs/2612.51096v1)
+_Shivesh Rane_ • 2026-12-31
 
-Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept ev...
+Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from tex...
 
-### [Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion](http://arxiv.org/abs/2612.49087v1)
-_Benito van der Zander_ • 2026-12-30
+### [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](http://arxiv.org/abs/2612.51095v1)
+_Qingxiang Zhu, Junjie Lu, Chuheng Zhang, Yaowei Zheng, Chonghan Liu, +1 more_ • 2026-12-31
 
-In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models w...
+Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measureme...
 
-### [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](http://arxiv.org/abs/2612.49083v1)
-_Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos_ • 2026-12-30
+### [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](http://arxiv.org/abs/2612.51092v1)
+_Haozheng Du, Emily Lu, Hangfeng He_ • 2026-12-31
 
-Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains re...
+Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses...
 
-### [CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models](http://arxiv.org/abs/2612.49068v1)
-_Keyi Li, Ziao Xiao, Yufei Ma_ • 2026-12-30
+### [Understanding the Principles and Techniques of Efficient LLM Inference](http://arxiv.org/abs/2612.51084v1)
+_Zhenyu Wang, Shahriar Nirjon_ • 2026-12-31
 
-Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while s...
+On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inf...
 
-### [Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation](http://arxiv.org/abs/2612.49062v1)
-_Xuemin Yu, Ankur Garg, A. B. Siddique, Samira Ebrahimi Kahou, Hassan Sajjad_ • 2026-12-30
+### [When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas](http://arxiv.org/abs/2612.51079v1)
+_Y. Santhosh Ashish, Ireddi Rakshitha, Yashwanth Devavarapu_ • 2026-12-31
 
-Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-assoc...
+Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based co...
 
-### [Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification](http://arxiv.org/abs/2612.49058v1)
-_Aditi Patodiya_ • 2026-12-30
+### [PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments](http://arxiv.org/abs/2612.51073v1)
+_Zheng Jiang, Fang Niu, Deyao Hong, Yong Yan, Houde Qian, +3 more_ • 2026-12-31
 
-Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from...
+AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent p...
 
-### [How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration](http://arxiv.org/abs/2612.49050v1)
-_Beining Xu, Qiang Ma, Jiahao Yuan, Sichen Wang, Chengxi Kuang, +3 more_ • 2026-12-30
+### [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](http://arxiv.org/abs/2612.51072v1)
+_Achira Lin, Chao Zhang_ • 2026-12-31
 
-Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection. Cali...
+Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independent...
 
-### [Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench](http://arxiv.org/abs/2612.49047v1)
-_Chuyu Ma, Shangzhe Ning, Weiyu Ma, Zikang Li, Xinyu Cui, +1 more_ • 2026-12-30
+### [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](http://arxiv.org/abs/2612.51061v1)
+_Lunjun Zhang, Jimmy Ba_ • 2026-12-31
 
-Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent wri...
+Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws...
 
-### [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](http://arxiv.org/abs/2612.49042v1)
-_Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng_ • 2026-12-30
+### [Fighting Goodhart's Law: Measuring Generalization Surprise in AI](http://arxiv.org/abs/2612.51058v1)
+_Lexin Zhou, Michel Liao, Ruiyu Wang, Kaiqu Liang, Boyi Wei, +29 more_ • 2026-12-31
 
-AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the an...
+AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI syste...
 
-### [Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget](http://arxiv.org/abs/2612.49041v1)
-_Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang_ • 2026-12-30
+### [Peacodec: Automatic Compressor Discovery with AI](http://arxiv.org/abs/2612.51042v1)
+_Dongyin Hu, Mingmin Zhao_ • 2026-12-31
 
-Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typicall...
+Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity spec...
 
-### [Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](http://arxiv.org/abs/2612.49036v1)
-_Anthonio Oladimeji Gabriel, Dimeji Olawuyi, Oloruntoba Ajayi, Temilola Aderemi_ • 2026-12-30
+### [When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation](http://arxiv.org/abs/2612.51008v1)
+_Ahsanul Karim Raiyan, Oishee Debnath, Raiyan Ahmed, Sayed Ashraful Islam Opin, Mohammed Rayyanul Haque, +1 more_ • 2026-12-31
 
-Interpretability methods can identify the parts of a language model that a behaviour depends on, and parameter-efficient methods can change a model by training a small number of weights. Together they suggest a "locate, then repair" strategy: find the parts that a task needs, then edit only those. We tested whether...
+Dense multilingual retrievers often prefer documents in the language of the query, and corrections for this bias are often tested on translated collections, where every language holds a copy of the answer. We ask how much a result on such data depends on the copies. Our probe is a classic baseline without parameters...
 
-### [Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions](http://arxiv.org/abs/2612.49032v1)
-_Xiang Cheng, Eaman Jahani, Siva Viswanathan_ • 2026-12-30
+### [When Does Prediction Help Planning? A Survey of World Models for Language Agents](http://arxiv.org/abs/2612.51004v1)
+_Tusher Bhomik, Soumik Bhattacharjee_ • 2026-12-31
 
-Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers. Prior research shows that an AI can improve collective decisions by giving...
+Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an expl...
 
-### [Reprise: Adapting Post-Trained Reasoning Language Models for Looping](http://arxiv.org/abs/2612.48999v1)
-_Miles Williams, Rui Li, Young D. Kwon, Stylianos I. Venieris_ • 2026-12-30
+### [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](http://arxiv.org/abs/2612.51000v1)
+_Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, +2 more_ • 2026-12-31
 
-Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size. However, prior work primarily focuses on either training looped language models from scratc...
+Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all...
 
-### [LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier](http://arxiv.org/abs/2612.48987v1)
-_Weijun Zeng, Jiani Li_ • 2026-12-30
+### [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](http://arxiv.org/abs/2612.50992v1)
+_Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, +2 more_ • 2026-12-31
 
-Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader t...
+Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context c...
 
-### [Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections](http://arxiv.org/abs/2612.48986v1)
-_Yong Zhang, Zhuochun Li, Kainan Liu, Zhigen Li, Ning Cheng, +4 more_ • 2026-12-30
+### [From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings](http://arxiv.org/abs/2612.50987v1)
+_Hongli Wen, Zhinan Xie, Xing Lan, Qinghao Hu, Jian Cheng, +1 more_ • 2026-12-31
 
-Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong atte...
+Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze...
 
-### [Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks](http://arxiv.org/abs/2612.48971v1)
-_K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe, W. B. S. Sameepa, R. W. M. S. M. Rasingolla, +5 more_ • 2026-12-30
+### [Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores](http://arxiv.org/abs/2612.50984v1)
+_Hongwei Zhang, Xixin Wu, Helen Meng_ • 2026-12-31
 
-Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for s...
+When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn...
 
-### [Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes](http://arxiv.org/abs/2612.48968v1)
-_Diogo Lima, Brunno Rodrigues, Helder Gomes Costa_ • 2026-12-30
+### [Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft](http://arxiv.org/abs/2612.50978v1)
+_Hao Sun, Honghao Yue_ • 2026-12-31
 
-Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Multiple Criteria Hierarchy Process (MCHP), ELECTRE TRI-B and Stochastic Multicriteria Acceptability Analysis (SMAA-TRI) t...
+A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its life, and its surface may have changed so that the same flow heats it more. This paper defines the all...
 
-### [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](http://arxiv.org/abs/2612.48956v1)
-_Piotr Bednarski, Maciej Pająk, Przemek Witaszczyk_ • 2026-12-30
+### [Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement](http://arxiv.org/abs/2612.50976v1)
+_Zeyi Chen, Enqi Cai, Weifan Yu, Zihan Ding, Lejun Zhang, +9 more_ • 2026-12-31
 
-Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, desig...
+Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults i...
 
-### [Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records](http://arxiv.org/abs/2612.48954v1)
-_Yin Huang, Yongqi Dong, Youhua Tang, Zhiyuan Liu_ • 2026-12-30
+### [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](http://arxiv.org/abs/2612.50975v1)
+_Fan Yang, Junsong Wu, Yihui Cai, Chenyang Fu, Ruiyuan Zhang, +14 more_ • 2026-12-31
 
-The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated repres...
+Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations p...
 
-### [When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks](http://arxiv.org/abs/2612.48948v1)
-_Yiming Liu, Ziyue Zhang, Kepeng Zhou, Xin Yu, Chongle Pan, +1 more_ • 2026-12-30
+### [Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents](http://arxiv.org/abs/2612.50973v1)
+_Florin Cuconasu, Kwei-Herng Lai, Mohammad Alqudah_ • 2026-12-31
 
-Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-ben...
+Self-evolving agents update themselves from experience, but doing so presupposes a signal (e.g., a reward, test, or evaluator) that already states what the agent should improve. This signal is harder to obtain when an agent serves a group rather than a single user: evidence for a shortfall is often distributed acros...
 
-### [Context-Freeness of Lambek Grammars with Finite Atomic Assumptions](http://arxiv.org/abs/2612.48941v1)
-_Zhe Lin, Yiheng Wang_ • 2026-12-30
+### [Decision Boundaries and Selective Risk in Reasoning Verification](http://arxiv.org/abs/2612.50972v1)
+_Haitian Zhong, Ziyang Xu_ • 2026-12-31
 
-We prove that finitely many atomic assumptions \({p_1,\ldots,p_k\seq q}\), \(k\geq1\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski. We allow recursive assumptions and also treat the calculus with brackets. To each cut-free derivation we assign a chordal graph. The distance be...
+A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the threshold changes which verdicts are wrong and when errors enter the risk-coverage curve. At a sm...
 
-### [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](http://arxiv.org/abs/2612.48936v1)
-_Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li, Trang Thi Nguyen, +1 more_ • 2026-12-30
+### [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](http://arxiv.org/abs/2612.50965v1)
+_Johnson Umeike, Lindsey Song, Shubh Sharma, Bahar Asgari_ • 2026-12-31
 
-LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a fram...
+Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compr...
 
-### [AI Agents Replacing Human Players: Application in Game Balancing](http://arxiv.org/abs/2612.48927v1)
-_Carlos J. Costa, Manuela Aparicio, Joao Tiago Aparicio, Sofia Aparicio_ • 2026-12-30
+### [Cut without warning: long inputs erase safety rules in local language model programs](http://arxiv.org/abs/2612.50961v1)
+_Stanley Nwakamma_ • 2026-12-31
 
-Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mecha...
+Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local programs do with an overlong prompt, and measure what the cut does to rule fol...
 
-_snapshot taken at 2026-12-31T20:40:49+00:00_
+_snapshot taken at 2027-01-01T20:59:45+00:00_
